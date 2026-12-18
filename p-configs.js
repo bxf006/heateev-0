@@ -9,7 +9,7 @@ window.EEV_PARAMETER_CONFIGS = {
   defaultId: 'default',
   profiles: [
     {
-      id: 'default',
+      id: '8kW',
       name: '8kW参数',
       params: {
         P357: 10,   // 制热初始曲线·回水45℃·外环1
@@ -21,7 +21,7 @@ window.EEV_PARAMETER_CONFIGS = {
       }
     },
     {
-      id: 'default',
+      id: '12kW',
       name: '12kW参数',
       params: {
         P357: 35,   // 制热初始曲线·回水45℃·外环1
@@ -33,7 +33,7 @@ window.EEV_PARAMETER_CONFIGS = {
       }
     }
     {
-      id: 'default',
+      id: '16kW',
       name: '16kW参数',
       params: {
         P357: 35,   // 制热初始曲线·回水45℃·外环1
