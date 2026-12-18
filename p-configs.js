@@ -6,7 +6,7 @@
  */
 window.EEV_PARAMETER_CONFIGS = {
   version: 1,
-  defaultId: 'default',
+  defaultId: '8kW',
   profiles: [
     {
       id: '8kW',
